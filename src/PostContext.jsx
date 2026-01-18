@@ -1,6 +1,7 @@
-import { createContext, useContext, useMemo } from 'react';
+import { createContext, useContext } from 'react';
 import { useState } from 'react';
 import { faker } from '@faker-js/faker';
+import { useMemo } from 'react';
 
 function createRandomPost() {
   return {

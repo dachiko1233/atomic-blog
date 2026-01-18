@@ -1,4 +1,4 @@
-import React, { useMemo, useState } from 'react';
+import React, { useEffect, useMemo, useState } from 'react';
 
 // function Count() {
 //   const [count, setCount] = useState(0);
@@ -20,7 +20,6 @@ import React, { useMemo, useState } from 'react';
 function Counter() {
   const [count, setCount] = useState(0);
   const [dark, setDark] = useState(false);
-
   // TODO: useMemo to calculate doubleCount
 
   const expenceValue = useMemo(() => {

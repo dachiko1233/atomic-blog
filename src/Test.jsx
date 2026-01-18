@@ -1,8 +1,9 @@
-import { useState } from 'react';
+import { memo, useState } from 'react';
 
-function SlowComponent() {
-  // If this is too slow on your maching, reduce the `length`
+const SlowComponent = memo(function SlowComponent() {
   const words = Array.from({ length: 100_000 }, () => 'WORD');
+
+  // If this is too slow on your maching, reduce the `length`
   return (
     <ul>
       {words.map((word, i) => (
@@ -12,7 +13,7 @@ function SlowComponent() {
       ))}
     </ul>
   );
-}
+});
 
 function Counter({ children }) {
   const [count, setCount] = useState(0);
